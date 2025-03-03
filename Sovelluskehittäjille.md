@@ -29,4 +29,8 @@ Sovellusta varten on luotu moduulit, joita käytetään sekä asiakas- että hal
 
 Sovellus käyttää PySide6:n kirjastoja käyttöliittymän toimimiseen. Tietokantaoperaatioissa käytetään Psycopg2-kirjastoa ja salauksessa cryptography-kirjastoa. Tarkemmat tiedot ilmenevät `requirements.txt` tiedostosta.
 
-## 
+## Toimenpiteet repositorion kloonaamisen jälkeen
+
+Kun repositorio on kloonattu tai siitä on luotu fork, tehdään ohjelmointiympäristön vaatimat asetukset. Sovellus on kirjoitettu `Python 3.12.7`-sersiolla. Sitä varten luodaan virtuaaliympäristö komenolla `python -m venv venv`. Jos koneessa on asennettuna oikea python versio, riittää, että virtuaaliympäristö aktivoidaan komenolla `./Activate.ps1` hakemistossa `venv\scripts`. Jos koneessa on usempia Python-versioita virtuaaliympäristö luodaan komenolla `py -3.12 -m venv venv`. Virtuaali ympäristön aktivoinnin jälkeen on syytä varmistaa tilariviltä, että visual Studio Code on ottanut tämän tulkin käyttöön. Jos aktivointi ei onnistu puuttuvien oikeuksien takia, suorita pääkäyttäjänä **Powershell**-komento `Set -ExecutionPolicy -ExecutionPolicy RemoteSigned`, joka mahdollistaa paikallisesti tallennettujen PowerShell-skriptien suorittamisen.
+
+
