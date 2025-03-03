@@ -1,6 +1,6 @@
 # Sovelluksen rakenne
 
-Sovellus on Python 3.12 versiolla kirjoitettu PySide6-sovellus. Sovellus on muutettu ajettavaksi tiedostoksi PyInstaller-ohjelmalla ja siitä on tehty NSIS-asennus. Sovelluksen lähdekoodi on tallennettu tähän repositorioon. Mukana on myös PyInstallerin ja NSIS:n konfiguraatiotiedostot. Lähdekoodi koostuu seuraavista tiedostoista ja hakemistoista:
+Sovellus on **Python 3.12** -versiolla kirjoitettu **PySide6**-sovellus. Sovellus on muutettu ajettavaksi tiedostoksi **PyInstaller**-ohjelmalla ja siitä on tehty **NSIS**-asennus. Sovelluksen lähdekoodi on tallennettu tähän repositorioon. Mukana ovat myös PyInstallerin ja NSIS:n konfiguraatiotiedostot. Lähdekoodi koostuu seuraavista tiedostoista ja hakemistoista:
 
 | Tiedosto tai hakemisto | Käyttötarkoitus |
 | --- | --- |
@@ -9,6 +9,23 @@ Sovellus on Python 3.12 versiolla kirjoitettu PySide6-sovellus. Sovellus on muut
 `user.ui` | Sovelluksen käyttöliittymä QtDesigner-muodossa
 `userUiResources_rc.py` | Sovelluksen resurssit, kuten kuvakkeet, Python-muodossa
 `userUiResources.qrc` | Sovelluksen resurssit, kuten kuvakeet QtDesigner-muodossa
+`settings.json` | Tietokantayhteyden asetukset
 `lendingModules` | Hakemistossa on sovelluksen käyttämät Python-moduulit
 `uiPictures` | Käyttöliittymään liittyvät kuvatiedostot
 `sounds` | Sovelluksen äänitiedostot
+
+## Moduulit
+
+Sovellusta varten on luotu moduulit, joita käytetään sekä asiakas- että hallintasovelluksessa. Mooduulien nimet ja käyttötarkoitukset ilmenevät seuraavasta taulukosta:
+
+| Moduulin nimi | Käyttötarkoitus |
+| --- | --- |
+`dbOperation.py` | Tietokantaoperaatiot: haku ,lisäys, päivitys ja poisto
+`cipher.py` | Tietokantayhteyden salasanan salaus ja purkaminen 
+`sound.py` | Sovelluksen äänipalautteen tuottamiseen tarvittavat metodit 
+
+## Tarvittavat kirjastot
+
+Sovellus käyttää PySide6:n kirjastoja käyttöliittymän toimimiseen. Tietokantaoperaatioissa käytetään Psycopg2-kirjastoa ja salauksessa cryptography-kirjastoa. Tarkemmat tiedot ilmenevät `requirements.txt` tiedostosta.
+
+## 
