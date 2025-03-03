@@ -9,6 +9,7 @@ Sovellus on **Python 3.12** -versiolla kirjoitettu **PySide6**-sovellus. Sovellu
 `user.ui` | Sovelluksen käyttöliittymä QtDesigner-muodossa
 `userUiResources_rc.py` | Sovelluksen resurssit, kuten kuvakkeet, Python-muodossa
 `userUiResources.qrc` | Sovelluksen resurssit, kuten kuvakeet QtDesigner-muodossa
+`currentCar.png` | Tiedosto, johon tallenetaan lainattaessa tietokannasta haettu auton kuva
 `settings.json` | Tietokantayhteyden asetukset
 `lendingModules` | Hakemistossa on sovelluksen käyttämät Python-moduulit
 `uiPictures` | Käyttöliittymään liittyvät kuvatiedostot
