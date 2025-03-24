@@ -34,3 +34,15 @@ Sovellus käyttää PySide6:n kirjastoja käyttöliittymän toimimiseen. Tietoka
 Kun repositorio on kloonattu tai siitä on luotu fork, tehdään ohjelmointiympäristön vaatimat asetukset. Sovellus on kirjoitettu `Python 3.12.7`-sersiolla. Sitä varten luodaan virtuaaliympäristö komenolla `python -m venv venv`. Jos koneessa on asennettuna oikea python versio, riittää, että virtuaaliympäristö aktivoidaan komenolla `./Activate.ps1` hakemistossa `venv\scripts`. Jos koneessa on usempia Python-versioita virtuaaliympäristö luodaan komenolla `py -3.12 -m venv venv`. Virtuaali ympäristön aktivoinnin jälkeen on syytä varmistaa tilariviltä, että visual Studio Code on ottanut tämän tulkin käyttöön. Jos aktivointi ei onnistu puuttuvien oikeuksien takia, suorita pääkäyttäjänä **Powershell**-komento `Set -ExecutionPolicy -ExecutionPolicy RemoteSigned`, joka mahdollistaa paikallisesti tallennettujen PowerShell-skriptien suorittamisen. 
 
 Kun virtuaali ympäristö on luotu ja otettu käyttöön, asennetaan tarvittavat kirjastot komenolla `pip install -r requirements.txt`. Sovelluksen toiminta testataan suorittamalla `user.py`.
+
+# Sovelluksen muuttaminen ajettavaksi tiedostoksi
+
+Sovellus muunetaan ajettavaan muotoon **PyInstaller**-ohjelmalla. Ohjeet tehtävän suorittamiseen löytyvät hallintaohjelman repositoriosta (https://github.com/HennaSalla/Autolainaus_hallinta/wiki/Sovelluskehitt%C3%A4jille#sovelluksen-muuttaminen-ajettavaksi-tiedostoksi).
+
+# Asennusohjelman rakentaminen
+
+Sovelluksen asentaminen tapahtuu **NSIS**-ohjelmaa käyttäen. Repositoriossa on `template.nsi`-skripti, joka sisältää tarvittavat tiedot varsinaisen asennus skriptin rakentamiseen. Varsinaisen asennus skriptin on `user.nsi`.
+
+Asennus skripti käänetään asennusohjelmaksi joko **NSIS**-ohjelmassa valitsemalla **Compile NSI scripts**. Sovellukselle voi myös tehdä yksinkertaisen asennuspaketin kopioimalla repositorioon `dist\user`-hakemiston sisällön ja tekemällä siitä **zip**-pakatun tiedoston käytämällä **NSIS**-ohjelman toimintoa `Installer based on .ZIP file`.
+
+Asennus skriptiin lisätään sunktio, joka mahdollistaa ohjelman suorittamisen asennuksen päätyttyä. Ohjelma antaa koneen kaikkille käyttäjille oikeuden päivittää `currentCar.png`-tiedostoa. Oikeus tarvitaan, mikäli sovellus asennetaan suojattuun hakemistoon, kuten `programfiles`.
