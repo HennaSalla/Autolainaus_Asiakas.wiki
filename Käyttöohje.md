@@ -12,9 +12,23 @@ _`Lainaa auto`-nappia (1) painamalla päästään itse lainaus sivulle jossa voi
 
 ## Asiakaskäyttöliitymän lainaus sivu
 
+Kuin `Lainaa auto`-painiketta on painettu aukeaa itse lainaus sivu. Kun sivu aukeaa näet `Lainaaja` tekstin jonka alapuolella on ihmisen kuva. Tämän alapuolella on teksti kenttä jossa lukee `Lue viivakoodi`. Tähän luetaan auton ajokortista lainaajan viivakoodi. Esiin ilemstyy myös `Kumoa`-nappi. Tästä alapuolella kuva.
+
 ![imge](https://i.imgur.com/21Bb0th.png)
 
+Jos oma henkilötunnus ei ole listastu lainaajaksi tulee esiin seuraava virheilmoitus joka pyyttää ottamaan yhteyttä henkilökuntaan:
+
+![imge](https://i.imgur.com/zQE722V.png)
+
+Kuin henkilötunnus on luettu se ei tule näkyviin mutta ihmisen kuvan alle tulee lainaajan nimi ja aukeaa uusi otsikko `Auto` jonka alapuolella on kuva autosta ja avaimista sekä reksiterikilvessä oleva tekstikenttä jossa lukee `Lue avain`. Tässä kohtaa luet auton avaimen perän. Ala puoellla kuva näkymästä.
+
 ![imge](https://i.imgur.com/5rCyPtj.png)
+
+Jos autosta on jäänyt palautus tekemättä ja luetkin auton avaimet jossa on lainaus käynissä tulee vastaan seuraavan lainen virhe ilmoitus joka ilmoittaa että autoaa ei ole palautettu ja pyytää ottamaan yhteyttä henkilökuntaan:
+
+![imge](https://i.imgur.com/wdwnkI3.png)
+
+Kun auton avaimenperäkin onlettu tulevat esiin viellä lainatun auton kuva sekä päivämäärä ja kellon aika koska auto on lainattu. Tämän jälkeen apina `OK`-nappia ja lainaus on suoritettu. Alhaalla kuva ja vähän lisää selitystä.
 
 ![imge](https://i.imgur.com/eKnXrID.png)
 
