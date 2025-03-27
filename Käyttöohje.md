@@ -36,4 +36,8 @@ _Loppu näkymässä näkyy `Lainaaja`-otsikko ja kuvake ja niiden alapuolella la
 
 ## Asiakaskäyttöliittymän palautus sivu
 
+`Palauta auto`-nappia painamalla päästään auton palautus sivulle. Alapuolella on kuva auton palautus sivusta.
+
 ![imge](https://i.imgur.com/7CK39S9.png)
+
+_Kun auton palautus sivu avautuu näkyy siellä otsikko `Auto` sekä sama auton kuvake kuin Lainaus sivulla. Siinä on myös teksti kenttää rekisterikilvessä jossa lukee `Lue avain` (1). Tähän kuin lukee auton avaimenpreässä olevan viivakoodin on auto palautettu ja siirytään takaisin sovelluksen alkunäkymään. Sivulla on myös `Kumoa`-nappi (2) jota voit painaa siinä kohtaa jos et tahdokkaan palauttaa autoa ja jatkaa lainaustasi viellä. Tämän painaminen palauttaa sinut sovelluksen alkunäkymään_
