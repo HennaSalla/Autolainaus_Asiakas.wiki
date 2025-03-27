@@ -32,6 +32,8 @@ Kun auton avaimenperäkin onlettu tulevat esiin viellä lainatun auton kuva sek�
 
 ![imge](https://i.imgur.com/eKnXrID.png)
 
+_Loppu näkymässä näkyy `Lainaaja`-otsikko ja kuvake ja niiden alapuolella lainaajan nimi (1) Oma hetusi on piilotettuna. Sen vieressä näkyy `Auto`-otsikko ja kuvake sekä rekisterinumero sekä auton merkki ja malli sekä paikka määrä kuski mukaan luettuna (2). Sivussa nähdään lainatun auton kuva (3). Sivun vasemassa alakulmassa on kalenterin kuva sekä päivämäärä jona auto on otettu lainaan (4) ja sen vieressä on kello kuvake jonka alapuolella on aika jolloin otit auton lainaan (5). Jos kaikki tiedot näyttävät oikealta voit painaa `OK`-painiketta (6) suoritaaksesi lainauksen ja palataksesi alkunäkymään. Jos joku lainaus tilanteessa on mennyt vikaan tai et haluakkaan ottaa auto lainaan voit missä tahansa kohtaa lainaus tilanetta painaa `Kumoa`-painiketta (7) joka palauttaa sinut sovelluksen alkunäkymään._
+
 ## Asiakaskäyttöliittymän palautus sivu
 
 ![imge](https://i.imgur.com/7CK39S9.png)
