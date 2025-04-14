@@ -46,3 +46,7 @@ Sovelluksen asentaminen tapahtuu **NSIS**-ohjelmaa käyttäen. Repositoriossa on
 Asennus skripti käänetään asennusohjelmaksi joko **NSIS**-ohjelmassa valitsemalla **Compile NSI scripts**. Sovellukselle voi myös tehdä yksinkertaisen asennuspaketin kopioimalla repositorioon `dist\user`-hakemiston sisällön ja tekemällä siitä **zip**-pakatun tiedoston käytämällä **NSIS**-ohjelman toimintoa `Installer based on .ZIP file`.
 
 Asennus skriptiin lisätään sunktio, joka mahdollistaa ohjelman suorittamisen asennuksen päätyttyä. Ohjelma antaa koneen kaikkille käyttäjille oikeuden päivittää `currentCar.png`-tiedostoa. Oikeus tarvitaan, mikäli sovellus asennetaan suojattuun hakemistoon, kuten `programfiles`.
+
+# Asiakkaan eirtyistoivomukset
+
+Asiakas halusi painikkeiden ympärille viivan. Sitä ei voi suoraan määritellä Qt Designer-ohjelman asetuksisata, vaan se on käsinlisättävä `Style Sheet`-määritykseen. Jos painikeille halutaan esimekriksi valkoinen reunaviiva, se määritellään seuraavasti: `border: 5px solid rgb(255, 255, 255);`. Näillä asetuksilla reunaviivasta tulee 5 pixeliä leveä yhtenäinen viiva jonka väri on tosiaan valkoinen. Valmis `border-color` määritys ei muuta reunan väriä. 
